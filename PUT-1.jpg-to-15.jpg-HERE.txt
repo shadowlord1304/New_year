@@ -1,0 +1,2 @@
+Add your photos here, named 1.jpg to 15.jpg
+Add float1.jpg to float10.jpg here for the floating photos

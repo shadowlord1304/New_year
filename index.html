@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy New Year, my love</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="stars"></canvas><div class="moon"></div>
+<div class="cloud" style="top:18%"></div>
+<div class="cloud" style="top:45%;animation-delay:-20s"></div>
+<div class="cloud" style="top:78%;animation-delay:-35s"></div>
+<canvas id="fx"></canvas>
+
+<section id="home" class="on">
+  <h1 id="title">A new year is coming, my love</h1>
+  <div id="count" aria-live="off"></div>
+  <button onclick="startSlides()">Open your surprise</button>
+  <button class="alt" onclick="party(8000)">Preview fireworks</button>
+</section>
+
+<section id="slides">
+  <div id="frame"></div>
+  <p id="caption"></p>
+  <div class="row">
+    <button class="alt" onclick="slide(-1)">Back</button>
+    <button onclick="slide(1)">Next</button>
+  </div>
+</section>
+
+<section id="notes"><p class="msg" id="msg"></p><button onclick="nextMsg()">Next</button></section>
+
+<section id="ask">
+  <h2>Can you accept me as your little trouble in your life?</h2>
+  <div class="row">
+    <button onclick="yes()">Yes, always</button>
+    <button class="alt" id="no" onclick="tease()">Let me think</button>
+  </div>
+</section>
+
+<section id="end"><h1>You said yes!</h1><p class="msg" id="final"></p><button class="alt" onclick="location.reload()">Watch again</button></section>
+
+<script src="script.js"></script>
+</body>
+</html>
